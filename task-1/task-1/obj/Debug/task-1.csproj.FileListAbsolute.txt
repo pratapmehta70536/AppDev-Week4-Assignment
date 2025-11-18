@@ -1,0 +1,7 @@
+D:\App development assignment\week-4\program\task-1\task-1\bin\Debug\task-1.exe.config
+D:\App development assignment\week-4\program\task-1\task-1\bin\Debug\task-1.exe
+D:\App development assignment\week-4\program\task-1\task-1\bin\Debug\task-1.pdb
+D:\App development assignment\week-4\program\task-1\task-1\obj\Debug\task-1.csproj.AssemblyReference.cache
+D:\App development assignment\week-4\program\task-1\task-1\obj\Debug\task-1.csproj.CoreCompileInputs.cache
+D:\App development assignment\week-4\program\task-1\task-1\obj\Debug\task-1.exe
+D:\App development assignment\week-4\program\task-1\task-1\obj\Debug\task-1.pdb
